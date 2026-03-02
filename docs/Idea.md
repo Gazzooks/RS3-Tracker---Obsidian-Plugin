@@ -1,5 +1,7 @@
 Obsidian plugin specifically for RS3
 
+Obsidian Developer Documentation: https://docs.obsidian.md/Home
+
 I already use Obsidian heavily; this is a nice cross-over between coding and my current RS3 setup.
 
 Plugin ideas:
