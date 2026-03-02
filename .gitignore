@@ -1,0 +1,33 @@
+# Node and dependencies
+node_modules/
+package-lock.json
+
+# Obsidian plugin build output (optional depending on your release strategy)
+# Usually, main.js and manifest.json are kept in version control for Obsidian plugins
+# so users can install them directly from GitHub releases.
+# But you may choose to ignore them and only release via GitHub Actions.
+# We will NOT ignore them here so your repo has a working plugin out-of-the-box.
+
+# IDE / Editor configuration
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Obsidian specific vault files (if testing inside a vault)
+.obsidian/
+
+# Build caching & logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache

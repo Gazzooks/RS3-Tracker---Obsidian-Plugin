@@ -1,0 +1,80 @@
+/* RS3 Tracker Plugin Custom Styles */
+
+/* Base Dashboard Class Scope */
+.dashboard-layout {
+  --rs3-primary: #00add8;
+  --rs3-secondary: #0d2231;
+  --rs3-accent: #ff9800;
+}
+
+/* Header Callout */
+.callout[data-callout="rs3-header"] {
+  --callout-color: 0, 173, 216;
+  --callout-icon: lucide-swords;
+  background-color: var(--rs3-secondary);
+  border: 1px solid var(--rs3-primary);
+  border-radius: 8px;
+}
+.callout[data-callout="rs3-header"] .callout-title {
+  font-size: 1.3em;
+  font-weight: 700;
+  color: var(--rs3-primary);
+}
+
+/* Grid Callout Container */
+.callout[data-callout="rs3-grid"] {
+  --callout-color: transparent;
+  --callout-icon: none;
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+}
+.callout[data-callout="rs3-grid"] > .callout-title {
+  display: none; /* Hide the title as it acts purely as a wrapper */
+}
+.callout[data-callout="rs3-grid"] > .callout-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.2rem;
+  padding: 5px 0;
+}
+
+/* Action Columns inside the Grid */
+.callout[data-callout="rs3-action-col"] {
+  --callout-color: 255, 152, 0;
+  --callout-icon: lucide-zap;
+  background-color: var(--background-secondary);
+  border-radius: 8px;
+  border-top: 3px solid var(--rs3-accent);
+  margin: 0; /* Remove internal margins so it fits grid */
+  height: 100%;
+}
+.callout[data-callout="rs3-action-col"] .callout-content p {
+  margin: 0;
+}
+.callout[data-callout="rs3-action-col"] ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+.callout[data-callout="rs3-action-col"] ul li {
+  margin-bottom: 8px;
+  padding: 10px;
+  background-color: var(--background-primary);
+  border-radius: 5px;
+  border: 1px solid var(--background-modifier-border);
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+.callout[data-callout="rs3-action-col"] ul li:hover {
+  background-color: var(--background-modifier-hover);
+  border-color: var(--rs3-accent);
+  transform: translateX(4px);
+}
+.callout[data-callout="rs3-action-col"] ul li a {
+  text-decoration: none;
+  color: var(--text-normal);
+  display: block;
+}

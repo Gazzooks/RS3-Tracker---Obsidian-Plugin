@@ -1,0 +1,10 @@
+{
+	"id": "rs3-obsidian-plugin",
+	"name": "RS3 Tracker",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "An Obsidian plugin to track RuneScape 3 profiles, quests, and maintain session logs.",
+	"author": "Antigravity",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}
